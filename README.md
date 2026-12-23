@@ -6,7 +6,7 @@
 
 **Zero-dependency Python 3.9+ multi-platform social copy formatter, sentence-aware thread splitter, copywriting hook generator, WCAG 2.2 alt-text accessibility auditor, UTM campaign URL builder/sanitizer, campaign exporter, and MCP server.**
 
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/omnipost-social-engine](https://zoth.nullai.tech/tools/omnipost-social-engine)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/omnipost-social-engine](https://zoth.tech/tools/omnipost-social-engine)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8091`
 - **Runtime Dependencies**: Zero external Python runtime packages (100% Python `stdlib`)
 - **License**: MIT (100% free and open-source)
@@ -37,7 +37,7 @@ src/omnipost_social_engine/
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/omnipost-social-engine.git
+git clone https://github.com/NullAITech/omnipost-social-engine.git
 cd omnipost-social-engine
 python3 -m pip install -e ".[dev]"
 
